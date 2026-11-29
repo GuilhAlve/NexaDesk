@@ -27,7 +27,7 @@ formLogin.addEventListener('submit', async (event) => {
     if (resultado.usuario.cargo === 'admin') {
       window.location.href = '/html/principalADM.html'
     } else {
-      window.location.href = '/html/principalusuario.html'
+      window.location.href = '/html/Principalusuario.html'
     }
   } catch (erro) {
     statusLogin.textContent = erro.message || 'Não foi possível conectar ao servidor.'

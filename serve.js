@@ -10,7 +10,7 @@ const diretorioAtual = path.dirname(fileURLToPath(import.meta.url))
 
 site.use(express.json())
 site.use(express.static(path.join(diretorioAtual, 'Front')))
-site.get('/', (_req, res) => res.redirect('/html/user.html'))
+site.get('/', (_req, res) => res.redirect('/html/index.html'))
 site.use('/api/usuarios', usuariosRouter)
 site.use('/api/organizacoes', organizacoesRouter)
 site.use('/api/chamados', chamadosRouter)
